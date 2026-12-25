@@ -1,0 +1,35 @@
+# Java
+*.class
+*.jar
+*.war
+target/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# JavaScript / Node
+node_modules/
+dist/
+npm-debug.log*
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Secrets and local config — never commit these
+.env
+*.key
+*.pem
